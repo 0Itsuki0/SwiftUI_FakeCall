@@ -9,6 +9,34 @@
 			<key>orderHint</key>
 			<integer>0</integer>
 		</dict>
+		<key>FakeCallWidgetExtension.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>1</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>98E8D1CE30E09D840073D4F4</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>98E8D1DB30E09D850073D4F4</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>98E8D1E530E09D850073D4F4</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>98E8D20130E0AEDB0073D4F4</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
 	</dict>
 </dict>
 </plist>
